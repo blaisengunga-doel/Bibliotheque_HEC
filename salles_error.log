@@ -1,0 +1,4 @@
+2026-07-12T19:26:13+00:00 - SQLSTATE[HY000]: General error: 1 no such column: emplacement
+#0 C:\php\salles.php(71): PDO->query('SELECT id, nom,...')
+#1 {main}
+

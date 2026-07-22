@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch PHP built-in server",
+      "type": "php",
+      "request": "launch",
+      "runtimeExecutable": "C:\\php\\php.exe",
+      "runtimeArgs": [
+        "-c",
+        "C:\\php\\php.ini",
+        "-S",
+        "127.0.0.1:8000",
+        "-t",
+        "${workspaceFolder}"
+      ],
+      "cwd": "${workspaceFolder}",
+      "port": 9003,
+      "env": {
+        "PHPRC": "C:\\php"
+      },
+      "serverReadyAction": {
+        "pattern": "Development Server \(http://localhost:([0-9]+)\\) started",
+        "uriFormat": "http://127.0.0.1:%s/Index.php",
+        "action": "openExternally"
+      }
+    }
+  ]
+}
